@@ -1,0 +1,20 @@
+p,li{
+    font-size:25px;
+}
+h2{
+    font-size:32px;
+}
+.body-background{
+    background-image:url("ka.jpg");
+    background-size:cover;
+    background-position:center;
+    font-family:'roboto',sans-serif;
+    color:beige;
+}
+.nav-bar{
+    background-color:grey;
+    width:fit-content;
+    padding:25px;
+    border-radius: 25px;
+    font-weight:bold;
+}

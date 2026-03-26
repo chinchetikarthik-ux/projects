@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hi and Bye Callbacks</title>
+</head>
+<body>
+
+    <h2>Two Callback Example (Hi & Bye)</h2>
+    <button onclick="startGreeting()">Click Me</button>
+
+    <p id="output"></p>
+
+    <script>
+        function greet(callback1, callback2) {
+            callback1();  
+            callback2();  
+        }
+
+      
+        function sayHi() {
+            document.getElementById("output").innerHTML += "Hello<br>";
+        }
+
+        function sayBye() {
+            document.getElementById("output").innerHTML += "hi<br>";
+        }
+
+        function startGreeting() {
+            document.getElementById("output").innerHTML = ""; 
+            greet(sayHi, sayBye);
+        }
+    </script>
+
+</body>
+</html>
